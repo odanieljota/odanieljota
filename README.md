@@ -77,50 +77,9 @@ daniel:
 
 ---
 
-## 🔁 Como eu trabalho
-
-```mermaid
-flowchart LR
-    A[🔍 Diagnóstico] --> B[🧭 Rastreamento]
-    B --> C[🎨 Criativos]
-    C --> D[🚀 Campanhas]
-    D --> E[📊 Análise]
-    E -->|otimiza e escala| C
-```
-
-1. **Diagnóstico:** entender o negócio, a oferta e quem compra.
-2. **Rastreamento:** garantir que cada lead e cada venda seja medido.
-3. **Criativos:** várias ideias no ar para o público escolher a vencedora.
-4. **Campanhas:** estrutura enxuta, verba onde dá resultado.
-5. **Análise:** números claros, decisões rápidas e o ciclo recomeça.
-
----
-
-## 📊 No GitHub
+## 📱 Minhas redes
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=odanieljota&show_icons=true&hide_border=true&bg_color=0d1117&title_color=8b5cf6&icon_color=2575fc&text_color=c9d1d9&locale=pt-br" alt="Estatísticas do GitHub" />
-  <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=odanieljota&hide_border=true&background=0d1117&ring=8b5cf6&fire=2575fc&currStreakLabel=8b5cf6&locale=pt_BR" alt="Sequência de contribuições" />
-</p>
-
----
-
-## 📬 Vamos conversar
-
-<p align="center">
-  <a href="https://github.com/odanieljota"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-  <!-- Troque os links abaixo pelos seus e remova os comentários para mostrar:
-  <a href="https://instagram.com/SEU_USUARIO"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
-  <a href="https://linkedin.com/in/SEU_USUARIO"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://wa.me/55SEUNUMERO"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
-  <a href="mailto:SEU_EMAIL"><img src="https://img.shields.io/badge/E--mail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail" /></a>
-  -->
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=odanieljota&label=Visitas%20no%20perfil&color=8b5cf6&style=flat" alt="Visitas no perfil" />
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2575fc,50:6a11cb,100:0f0c29&height=120&section=footer" alt="" width="100%" />
+  <a href="https://instagram.com/odanieljota"><img src="https://img.shields.io/badge/Instagram-@odanieljota-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram @odanieljota" /></a>
+  <a href="https://www.linkedin.com/in/odanieljota"><img src="https://img.shields.io/badge/LinkedIn-@odanieljota-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn @odanieljota" /></a>
 </p>
