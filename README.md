@@ -3,12 +3,6 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:6a11cb,100:2575fc&height=220&section=header&text=Daniel%20Jr&fontSize=72&fontColor=ffffff&fontAlignY=38&desc=Gestor%20de%20Tr%C3%A1fego%20Pago&descAlignY=60&descSize=20&animation=fadeIn" alt="Daniel Jr, Gestor de Tráfego Pago" width="100%" />
 </p>
 
-<p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=24&duration=3500&pause=900&color=8B5CF6&center=true&vCenter=true&width=640&lines=Transformo+cliques+em+clientes.;Meta+Ads+%2B+Google+Ads+com+dados+de+verdade.;Rastreamento+que+n%C3%A3o+perde+convers%C3%A3o.;Criativos+que+param+o+scroll.;IA+no+fluxo+de+trabalho%2C+todos+os+dias." alt="Frases digitando" />
-  </a>
-</p>
-
 ---
 
 ## 👋 Oi, eu sou o Daniel Jr
