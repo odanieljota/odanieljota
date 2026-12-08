@@ -1,6 +1,6 @@
 <!-- Capa -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:6a11cb,100:2575fc&height=220&section=header&text=Daniel&fontSize=72&fontColor=ffffff&fontAlignY=38&desc=Tr%C3%A1fego%20pago%20%E2%80%A2%20Criativos%20%E2%80%A2%20IA&descAlignY=60&descSize=20&animation=fadeIn" alt="Capa: Daniel, tráfego pago, criativos e IA" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:6a11cb,100:2575fc&height=220&section=header&text=Daniel%20Jr&fontSize=72&fontColor=ffffff&fontAlignY=38&desc=Gestor%20de%20Tr%C3%A1fego%20Pago&descAlignY=60&descSize=20&animation=fadeIn" alt="Daniel Jr, Gestor de Tráfego Pago" width="100%" />
 </p>
 
 <p align="center">
@@ -11,22 +11,9 @@
 
 ---
 
-## 👋 Oi, eu sou o Daniel
+## 👋 Oi, eu sou o Daniel Jr
 
 Sou **gestor de tráfego pago** e trabalho no ponto onde **mídia, dados e criativo** se encontram.
-Monto campanhas que geram resultado, configuro o rastreamento para que cada conversão seja contada e
-crio as peças que fazem o público parar e prestar atenção. No meio disso tudo, uso **IA** para ir mais rápido
-e decidir melhor.
-
-```yaml
-daniel:
-  foco: "campanhas que viram vendas e leads, não só cliques"
-  midia: [Meta Ads, Google Ads]
-  dados: [GA4, Google Tag Manager, Conversions API, server-side tracking]
-  criativo: [anúncios para Feed e Story, design, mockups]
-  ia: [Claude, automações, análises de campanha]
-  mentalidade: "teste, mede, ajusta, escala"
-```
 
 ---
 
